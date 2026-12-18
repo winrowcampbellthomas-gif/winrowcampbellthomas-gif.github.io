@@ -1,0 +1,30 @@
+.back a
+{
+    margin-left: calc(50% - 300px);
+    font-size: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+main
+{
+    text-align: center;
+}
+
+main h3
+{
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+main h4
+{
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+main p
+{
+    font-size: 20px;
+    margin-bottom:25px;
+}
