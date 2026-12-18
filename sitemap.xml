@@ -2,8 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://https://thomaswinrowcampbell.com/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://https://thomaswinrowcampbell.com/about.html</loc>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://https://thomaswinrowcampbell.com/maths.html</loc>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://https://thomaswinrowcampbell.com/music.html</loc>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://https://thomaswinrowcampbell.com/contact.html</loc>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://thomaswinrowcampbell.com/upcoming_concerts/05_03_2027_1.html</loc>
     <priority>1.00</priority>
   </url>
 </urlset>
