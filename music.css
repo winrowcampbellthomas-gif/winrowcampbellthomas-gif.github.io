@@ -1,0 +1,76 @@
+.concert_link
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+.upcoming_concerts
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: min(calc(100% - 100px), 1000px);
+    margin: auto;
+    gap: 25px;
+}
+
+@media (max-width: 900px)
+{
+
+.upcoming_concerts
+{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: calc(100% - 100px);
+    margin: auto;
+    gap: 25px;
+}
+
+}
+
+@media (max-width: 500px)
+{
+
+.upcoming_concerts
+{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    max-width: calc(100% - 100px);
+    margin: auto;
+    gap: 25px;
+}
+
+}
+
+.concert {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.concert img
+{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.concert_info h3
+{
+    font-size: 23px;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+.concert_info p
+{
+    font-size: 20px;
+    text-align: center;
+}
+
+.upcoming_concert_text
+{
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 25px;
+}
