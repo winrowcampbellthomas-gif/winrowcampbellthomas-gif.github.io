@@ -70,6 +70,18 @@ body
 
 }
 
+.box a:link
+{
+    color: red;
+    text-decoration: none;
+}
+
+.box a:visited
+{
+    color: red;
+    text-decoration: none;
+}
+
 .copyright
 {
     margin-top: 35px;
